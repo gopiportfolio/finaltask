@@ -7,314 +7,675 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
 
-    <link rel="stylesheet" href="css/988ac3a84984ff97.css" data-precedence="next">
+   <link rel="stylesheet" href="css/style.css" data-precedence="next">
     
     <script src="https://cdn.tailwindcss.com"></script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
 <script src="https://cdn.tailwindcss.com"></script>
 
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
 
   </head>
+
   <body class="geist_a71539c9-module__T19VSG__variable antialiased">
- 
-<header id="navbar"
-class="custom-header fixed top-0 left-0 right-0 z-50 flex justify-center w-full">
-
-  <div class="custom-header-inner pointer-events-auto">
-
-    <!-- LEFT SIDE -->
-    <div class="flex items-center gap-10">
-      <img class="logo-img" src="img/logo.f38a73ad.svg">
-
-      <!-- Desktop Menu -->
-      <nav class="desktop-nav">
-        <a href="index.html#platform">Platform</a>
-        <a href="index.html#economics">Economics</a>
-        <a href="index.html#lifecycle">Lifecycle</a>
-        <a href="index.html#network">Network</a>
-        <a href="index.html#security">Security</a>
-        <a href="Careers.html">Careers</a>
-      </nav>
+ <header id="header">
+  <div class="nav-container">
+    <div class="logo">
+<img src="img/logo.png" class="site-logo" alt="Logo">
     </div>
 
-    <!-- RIGHT SIDE -->
-    <div class="desktop-actions">
-      <button class="login-btn">Login</button>
-      <button class="demo-btn">Request Demo</button>
-    </div>
+  
+    <nav id="nav">
 
-    <!-- Hamburger Button -->
-    <div class="hamburger" id="hamburger">
-      ☰
-    </div>
+  <a href="index.html">Home</a>
 
+  <!-- ABOUT -->
+  <div class="dropdown">
+    <a href="about.html" class="dropbtn">
+      About Us <span class="arrow">▾</span>
+    </a>
+
+    <div class="dropdown-menu">
+      <a href="about.html#keystrength">Key Strength</a>
+      <a href="about.html#capabilities">Capabilities</a>
+      <a href="about.html#speciality">Speciality</a>
+    </div>
   </div>
 
-  <!-- Mobile Menu -->
-  <div class="mobile-menu" id="mobileMenu">
-    <a href="index.html#platform">Platform</a>
-    <a href="index.html#economics">Economics</a>
-    <a href="index.html#lifecycle">Lifecycle</a>
-    <a href="index.html#network">Network</a>
-    <a href="index.html#security">Security</a>
-    <a href="Careers.html">Careers</a>
-    <button class="login-btn mt-4">Login</button>
-    <button class="demo-btn mt-2">Request Demo</button>
-  </div>
+  <a href="services.html">Services</a>
+  <a href="product.html">Product Handled</a>
+  <a href="clients.html">Clients</a>
+  <a href="contact.html" class="demo-btn">Contact Us</a>
 
+</nav>
+
+
+
+      
+
+      <!-- SERVICES 
+      <div class="dropdown mega">
+        <a href="#">Services ▾</a>
+
+        <div class="mega-menu" style="margin-top: 30px;">
+          <div class="mega-column">
+            <a href="#">Web Development</a>
+            <a href="#">Mobile App Development</a>
+            <a href="#">UI/UX Design</a>
+            <a href="#">E-Commerce Solutions</a>
+          </div>
+
+          <div class="mega-column">
+            <a href="#">SEO Optimization</a>
+            <a href="#">Digital Marketing</a>
+            <a href="#">Brand Strategy</a>
+            <a href="#">Content Creation</a>
+          </div>
+
+          <div class="mega-column">
+            <a href="#">Cloud Services</a>
+            <a href="#">AI & Automation</a>
+            <a href="#">Cyber Security</a>
+            <a href="#">IT Consulting</a>
+          
+          </div>
+
+ <div class="mega-column">
+            <a href="#">Cloud Services</a>
+              <a href="#">Maintenance & Support</a>
+          </div>
+
+          </div>
+
+  
+      </div>-->
+    
+
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+  </div>
 </header>
-
 <script>
-window.addEventListener("scroll", function () {
-  const navbar = document.getElementById("navbar");
+const header = document.getElementById("header");
+const menuToggle = document.getElementById("menu-toggle");
+const nav = document.getElementById("nav");
 
-  if (window.scrollY > 80) {
-    navbar.classList.add("shrink");
-  } else {
-    navbar.classList.remove("shrink");
+window.addEventListener("scroll", function(){
+  if(window.scrollY > 80){
+    header.classList.add("shrink");
+  }else{
+    header.classList.remove("shrink");
   }
 });
-</script>
 
-<script>
-const hamburger = document.getElementById("hamburger");
-const mobileMenu = document.getElementById("mobileMenu");
-
-hamburger.addEventListener("click", function(){
-  mobileMenu.classList.toggle("active");
+/* Mobile menu */
+menuToggle.addEventListener("click", function(){
+  nav.classList.toggle("active");
 });
 
-
-document.querySelectorAll("#mobileMenu a").forEach(link => {
-  link.addEventListener("click", function(){
-    mobileMenu.classList.remove("active");
+/* Mobile dropdown */
+document.querySelectorAll(".dropdown > a").forEach(item=>{
+  item.addEventListener("click", function(e){
+    if(window.innerWidth < 992){
+      e.preventDefault();
+      this.parentElement.classList.toggle("active");
+    }
   });
 });
 </script>
 
 
 
-    <main class="relative">
-        <div class="px-7.5 md:px-16">
-        <div class="h-auto md:h-screen flex flex-col justify-between">
-          <section class="w-full  mt-[calc(100px+20px)]  md:mt-[calc(100px+80px)] flex flex-col items-start justify-between  lg:flex-row">
-            <div class="flex flex-col justify-center flex-1 gap-6">
-              <div class="flex flex-row items-center justify-center py-1.5 px-2.5 rounded-md gap-2 border text-brand-purple w-fit">
-                <span class="w-2 h-2 rounded-full bg-brand-purple animate-pulse block shrink-0"></span>
-                <span class="text-sm leading-5">Trained on $775M+ in distressed assets across millions of real recovery outcomes</span>
-              </div>
-              <h1 class="font-medium  text-[2.5rem] md:text-4xl lg:text-[3.5rem] leading-2xl md:leading-3xl lg:leading-4xl text-secodnary w-full lg:w-[622px]" style="line-height: 4.5rem;">The Operating System for Loan Performance</h1>
-              <p class="text-brand-secondary text-base md:text-lg leading-base md:leading-lg text-secondary w-full lg:w-[600px]" >From prevention to recovery. <br>AI- orchestrated intelligence and task fulfilment across the loan lifecycle, improving resolution rates, reducing cost, and strengthening performance with every interaction. </p>
-            </div>
-            <div class="flex items-center justify-center w-[90%] mx-auto my-10 md:my-0 flex-1">
-              <svg viewBox="0 0 412 412" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full lg:w-[320px] lg:h-[320px] xl:w-[412px] xl:h-[412px]" style="overflow:visible">
-                <circle cx="205.712" cy="205.712" r="205.212" stroke="#E3E1E0" stroke-width="1" fill="none" opacity="1" stroke-dasharray="1000 0" stroke-dashoffset="-30"></circle>
-                <circle cx="206.023" cy="205.154" r="142.566" stroke="#E3E1E0" stroke-width="1" fill="none" opacity="1" stroke-dasharray="1000 0" stroke-dashoffset="-15"></circle>
-                <path d="M289.518 214.525C313.116 192.307 327.849 160.78 327.849 125.811C327.849 58.5292 273.306 3.98633 206.024 3.98633C138.742 3.98633 84.1992 58.5292 84.1992 125.811C84.1992 160.78 98.9323 192.307 122.53 214.525" stroke="#E3E1E0" stroke-width="1" fill="none" opacity="1" stroke-dasharray="1000 0" stroke-dashoffset="-20"></path>
-                <path d="M242.83 242.011C246.517 230.383 248.506 218 248.506 205.151C248.506 173.002 236.053 143.762 215.707 121.99" stroke="#E3E1E0" stroke-width="1" fill="none" opacity="1" stroke-dasharray="1000 0" stroke-dashoffset="-20"></path>
-                <path d="M215.706 121.992C193.472 98.1999 161.813 83.3281 126.68 83.3281C59.3983 83.3281 4.85547 137.871 4.85547 205.153C4.85547 272.435 59.3983 326.978 126.68 326.978C181.114 326.978 227.21 291.277 242.829 242.013" stroke="#E3E1E0" stroke-width="1" fill="none" opacity="1" stroke-dasharray="1000 0" stroke-dashoffset="-20"></path>
-                <path d="M163.793 190.471C167.551 159.181 183.171 131.539 206.025 112.172" stroke="#E3E1E0" stroke-width="1" fill="none" opacity="1" stroke-dasharray="1000 0" stroke-dashoffset="-20"></path>
-                <path d="M206.024 112.172C227.256 94.1793 254.732 83.3281 284.742 83.3281C352.024 83.3281 406.567 137.871 406.567 205.153C406.567 272.435 352.024 326.978 284.742 326.978C230.193 326.978 184.018 291.126 168.494 241.7" stroke="#E3E1E0" stroke-width="1" fill="none" opacity="1" stroke-dasharray="1000 0" stroke-dashoffset="-20"></path>
-                <path d="M168.493 241.7C164.87 230.162 162.916 217.885 162.916 205.152C162.916 200.183 163.213 195.284 163.792 190.471" stroke="#E3E1E0" stroke-width="1" fill="none" opacity="1" stroke-dasharray="1000 0" stroke-dashoffset="-20"></path>
-                <path d="M197.11 289.78C175.391 267.288 163.15 237.307 162.922 206.042C162.694 174.776 174.496 144.619 195.885 121.814" stroke="#E3E1E0" stroke-width="1" fill="none" opacity="1" stroke-dasharray="1000 0" stroke-dashoffset="-20"></path>
-                <path d="M214.317 120.527C236.037 143.018 248.277 172.999 248.506 204.265C248.734 235.531 236.932 265.687 215.543 288.493" stroke="#E3E1E0" stroke-width="1" fill="none" opacity="1" stroke-dasharray="1000 0" stroke-dashoffset="-20"></path>
-                <path d="M290.336 213.132C267.845 234.851 237.864 247.092 206.598 247.32C175.333 247.548 145.176 235.746 122.37 214.357" stroke="#E3E1E0" stroke-width="1" fill="none" opacity="1" stroke-dasharray="1000 0" stroke-dashoffset="-20"></path>
-                <path d="M121.086 196.548C143.577 174.828 173.558 162.588 204.824 162.36C236.089 162.132 266.246 173.934 289.052 195.323" stroke="#E3E1E0" stroke-width="1" fill="none" opacity="1" stroke-dasharray="1000 0" stroke-dashoffset="-20"></path>
-                <path d="M289.427 195.072C313.078 217.294 327.849 248.858 327.849 283.871C327.849 351.153 273.306 405.696 206.024 405.696C138.742 405.696 84.1992 351.153 84.1992 283.871C84.1992 248.858 98.9703 217.294 122.621 195.072" stroke="#E3E1E0" stroke-width="1" fill="none" opacity="1" stroke-dasharray="1000 0" stroke-dashoffset="-20"></path>
-                <circle cx="202.275" cy="205.152" r="24.4897" stroke="#E3E1E0" stroke-width="1" fill="none" opacity="1" pathLength="1" stroke-dashoffset="0" stroke-dasharray="1 1"></circle>
-                <circle cx="206.024" cy="205.153" r="83.8403" stroke="#E3E1E0" stroke-width="1" fill="none" opacity="1" pathLength="1" stroke-dashoffset="0" stroke-dasharray="1 1"></circle>
-                <g opacity="1">
-                  <circle cx="202.274" cy="205.153" r="22.4907" fill="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                  <path d="M204.156 208.901C206.238 208.901 207.932 207.22 207.932 205.153C207.932 203.086 206.238 201.404 204.156 201.404V203.304C205.183 203.304 206.018 204.133 206.018 205.153C206.018 206.172 205.183 207.002 204.156 207.002C203.128 207.002 202.293 206.172 202.293 205.153H200.379C200.379 207.22 202.073 208.901 204.156 208.901Z" fill="white" opacity="1"></path>
-                  <path d="M200.429 208.901V207.002C199.402 207.002 198.566 206.172 198.566 205.153C198.566 204.133 199.402 203.304 200.429 203.304C201.456 203.304 202.292 204.133 202.292 205.153H204.206C204.206 203.086 202.512 201.404 200.429 201.404C198.347 201.404 196.652 203.086 196.652 205.153C196.652 207.22 198.347 208.901 200.429 208.901Z" fill="white" opacity="1"></path>
-                </g>
-                <g style="transform-origin: 284.74px 205px 0px; animation: 12.05s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="163.448" cy="212.247" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 284.74px 205px 0px; animation: 12.02s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="177.392" cy="260.175" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 125.81px 0px; animation: 12.04s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="256.686" cy="235.776" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 283.87px 0px; animation: 12.07s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="206.147" cy="161.708" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 283.87px 0px; animation: 12.04s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="143.407" cy="180.007" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 283.87px 0px; animation: 12.05s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="268.888" cy="180.007" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 283.87px 0px; animation: 12.06s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="112.909" cy="205.276" r="2.11" stroke-width="1" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 126.68px 205px 0px; animation: 12.04s linear infinite orbit-ccw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="221.831" cy="280.216" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 126.68px 205px 0px; animation: 12.07s linear infinite orbit-ccw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="206.147" cy="297.643" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 205px 0px; animation: 10.81s linear infinite orbit-ccw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="143.407" cy="148.635" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 126.68px 205px 0px; animation: 12.14s linear infinite orbit-ccw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="232.288" cy="139.923" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 283.87px 0px; animation: 12.08s linear infinite orbit-ccw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="313.327" cy="225.319" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 205px 0px; animation: 12.77s linear infinite orbit-ccw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="63.2392" cy="214.862" r="2.11" stroke-width="1" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 125.81px 0px; animation: 12.04s linear infinite orbit-ccw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="315.942" cy="176.52" r="2.11" stroke-width="1" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 126.68px 205px 0px; animation: 12.05s linear infinite orbit-ccw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="182.62" cy="97.2253" r="2.11" stroke-width="1" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 284.74px 205px 0px; animation: 12.04s linear infinite orbit-ccw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="224.446" cy="99.8386" r="2.11" stroke-width="1" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 205px 0px; animation: 12.8s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="221.831" cy="348.184" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 284.74px 205px 0px; animation: 12.11s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="259.302" cy="325.528" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 205px 0px; animation: 12.8s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="333.37" cy="272.374" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 284.74px 205px 0px; animation: 12.03s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="321.171" cy="320.3" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 283.87px 0px; animation: 12.05s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="95.4813" cy="233.161" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 283.87px 0px; animation: 12.09s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="103.323" cy="350.798" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 125.81px 0px; animation: 12.03s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="143.407" cy="22.2839" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 205px 0px; animation: 12.71s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="83.2821" cy="134.694" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 125.81px 0px; animation: 12.14s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="100.71" cy="59.7546" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 126.68px 205px 0px; animation: 12.06s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="81.538" cy="91.9968" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 126.68px 205px 0px; animation: 12.08s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="138.179" cy="83.2819" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 125.81px 0px; animation: 12.05s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="229.675" cy="6.60031" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 125.81px 0px; animation: 12.05s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="301.128" cy="50.1687" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 284.74px 205px 0px; animation: 12.08s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="298.515" cy="83.2819" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 126.68px 205px 0px; animation: 12.06s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="4.85635" cy="201.792" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 205px 0px; animation: 12.79s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="349.054" cy="190.464" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 284.74px 205px 0px; animation: 12.09s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="403.952" cy="176.52" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 205px 0px; animation: 12.78s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="65.8544" cy="174.778" r="2.61" stroke-width="0" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 283.87px 0px; animation: 12.06s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="84.1532" cy="280.216" r="2.11" stroke-width="1" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 283.87px 0px; animation: 12.08s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="313.327" cy="342.956" r="2.11" stroke-width="1" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 283.87px 0px; animation: 12.03s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="186.104" cy="403.081" r="2.11" stroke-width="1" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 205px 0px; animation: 12.72s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="156.477" cy="337.727" r="2.11" stroke-width="1" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 126.68px 205px 0px; animation: 12.08s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="60.6259" cy="308.1" r="2.11" stroke-width="1" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 284.74px 205px 0px; animation: 12.07s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="384.782" cy="274.987" r="2.11" stroke-width="1" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 205px 0px; animation: 12.76s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="343.825" cy="241.874" r="2.11" stroke-width="1" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 284.74px 205px 0px; animation: 12.02s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="403.952" cy="222.704" r="2.11" stroke-width="1" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 125.81px 0px; animation: 12.08s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="328.142" cy="134.694" r="2.11" stroke-width="1" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 205px 0px; animation: 12.73s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="313.327" cy="112.038" r="2.11" stroke-width="1" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 205px 0px; animation: 12.76s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="211.376" cy="62.3698" r="2.11" stroke-width="1" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 205px 0px; animation: 12.74s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="103.323" cy="106.809" r="2.11" stroke-width="1" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 206px 205px 0px; animation: 12.73s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="263.659" cy="75.4401" r="2.11" stroke-width="1" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 284.74px 205px 0px; animation: 12.06s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="346.44" cy="99.8385" r="2.11" stroke-width="1" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-                <g style="transform-origin: 126.68px 205px 0px; animation: 12.1s linear infinite orbit-cw; transition: transform-origin 0.5s ease-out;">
-                  <circle cx="19.6708" cy="265.401" r="2.11" stroke-width="1" opacity="1" fill="#6F42C1" stroke="#6F42C1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </g>
-              </svg>
-            </div>
-          </section>
-          <div class="w-full  bg-white">
-            <div class="mx-5 md:mx-auto ">
-              <div class="grid grid-cols-1 md:grid-cols-4  border-gray-100 mb-6">
-                <div class="border-dash-box relative py-3 text-[#E6E6ED]">
-                  <div class="relative w-full  h-20  flex items-center justify-center overflow-hidden">
-                    <div class="absolute inset-0 flex items-center justify-center" style="opacity: 1; filter: blur(0px); transform: none;">
-                      <img alt="finaglenbfc" class="max-h-[40px] w-auto object-contain" src="img/finaglenbfc.svg">
-                    </div>
-                  </div>
-                </div>
-                <div class="border-dash-box relative py-3 text-[#E6E6ED]">
-                  <div class="relative w-full  h-20  flex items-center justify-center overflow-hidden">
-                    <div class="absolute inset-0 flex items-center justify-center" style="opacity: 1; filter: blur(0px); transform: none;">
-                      <img alt="indiabullsarc" class="max-h-[40px] w-auto object-contain" src="img/indiabullsarc.svg">
-                    </div>
-                  </div>
-                </div>
-                <div class="border-dash-box relative py-3 text-[#E6E6ED]">
-                  <div class="relative w-full  h-20  flex items-center justify-center overflow-hidden">
-                    <div class="absolute inset-0 flex items-center justify-center" style="opacity: 1; filter: blur(0px); transform: none;">
-                      <img alt="indusind" class="max-h-[40px] w-auto object-contain" src="img/indusindbank.svg">
-                    </div>
-                  </div>
-                </div>
-                <div class="border-dash-box relative py-3 text-[#E6E6ED]">
-                  <div class="relative w-full  h-20  flex items-center justify-center overflow-hidden">
-                    <div class="absolute inset-0 flex items-center justify-center" style="opacity: 1; filter: blur(0px); transform: none;">
-                      <img alt="Dhani" class="max-h-[40px] w-auto object-contain" src="img/dhani.svg">
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+  <main >
 
+
+
+<section class="enterprise-slider">
+
+  <div class="slider-wrapper">
+
+    <div class="slide active" style="background-image:url('img/ban2.jpg');">
+      <div class="slide-content">
+        <h2>Smart Risk Management</h2>
+        <p>Delivering strategic financial protection solutions.</p>
+      </div>
+    </div>
+
+    <div class="slide" style="background-image:url('img/ban3.jpg');">
+      <div class="slide-content">
+        <h2>Corporate Advisory</h2>
+        <p>Expert consultation tailored for enterprise growth.</p>
+      </div>
+    </div>
+
+    <div class="slide" style="background-image:url('img/ban4.jpg');">
+      <div class="slide-content">
+        <h2>End-to-End Support</h2>
+        <p>From planning to execution with complete transparency.</p>
+      </div>
+    </div>
+
+    <div class="slide" style="background-image:url('img/ban5.jpg');">
+      <div class="slide-content">
+        <h2>Trusted Professionals</h2>
+        <p>Committed to excellence and long-term partnerships.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Dots -->
+  <div class="slider-dots">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+
+</section>
+
+<script>
+const slides = document.querySelectorAll(".slide");
+const dots = document.querySelectorAll(".dot");
+
+let currentIndex = 0;
+let interval = setInterval(nextSlide, 5000);
+
+function showSlide(index){
+  slides.forEach((slide,i)=>{
+    slide.classList.remove("active");
+    dots[i].classList.remove("active");
+  });
+
+  slides[index].classList.add("active");
+  dots[index].classList.add("active");
+}
+
+function nextSlide(){
+  currentIndex++;
+  if(currentIndex >= slides.length){
+    currentIndex = 0;
+  }
+  showSlide(currentIndex);
+}
+
+/* Dot Click */
+dots.forEach((dot,i)=>{
+  dot.addEventListener("click",()=>{
+    currentIndex = i;
+    showSlide(currentIndex);
+  });
+});
+
+/* Pause on Hover */
+document.querySelector(".enterprise-slider").addEventListener("mouseenter",()=>{
+  clearInterval(interval);
+});
+
+document.querySelector(".enterprise-slider").addEventListener("mouseleave",()=>{
+  interval = setInterval(nextSlide, 5000);
+});
+</script>
+
+
+
+
+
+
+
+
+<section class="info-section">
+
+  <div class="info-container">
+
+    <div class="info-box">
+      <div class="icon"><i class="fa-solid fa-users icon"></i></div>
+      <a href="about.html"><h3 >ABOUT US</h3></a>
+    </div>
+
+    <div class="info-box">
+      <div class="icon"><i class="fa-solid fa-thumbs-up icon"></i></div>
+       <a href="about.html#keystrength"><h3>KEY STRENGTH</h3></a>
+    </div>
+
+    <div class="info-box">
+      <div class="icon"><i class="fa-solid fa-gear icon"></i></div>
+      <a href="about.html#capabilities"><h3>CAPABILITIES</h3></a> 
+    </div>
+
+    <div class="info-box">
+      <div class="icon"><i class="fa-solid fa-trophy icon"></i></div>
+       <a href="about.html#speciality"><h3>SPECIALITY</h3></a>
+    </div>
+
+  </div>
+
+</section>
+
+<script>
+const boxes = document.querySelectorAll(".info-box");
+
+function revealOnScroll(){
+  const triggerBottom = window.innerHeight * 0.85;
+
+  boxes.forEach(box=>{
+    const boxTop = box.getBoundingClientRect().top;
+
+    if(boxTop < triggerBottom){
+      box.classList.add("show");
+    }
+  });
+}
+
+window.addEventListener("scroll", revealOnScroll);
+revealOnScroll();
+</script>
+
+
+
+
+
+        <section class=" services-section">
+       
+
+  <h2 class="section-title">SERVICES</h2>
+
+  <div class="services-container">
+
+    <!-- CARD -->
+    <div class="service-card">
+      <div class="service-img">
+        <img src="img/1.jpg" alt="">
+        <div class="overlay"></div>
+      </div>
+      <div class="service-content">
+        <h3>Pre Disbursal</h3>
+        <p>Contact Point Verification (CPV)</p>
+        <p>Credit Processing Authority (CPA)</p></br>
+        <a href="services.html" class="read-btn">
+  <span class="btn-text" style="color: white;">Read More</span>
+  <span class="arrow" style="color: white;">→</span>
+</a>
+      </div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-img">
+        <img src="img/2.jpg" alt="">
+        <div class="overlay"></div>
+      </div>
+      <div class="service-content">
+        <h3>Post Disbursal</h3>
+        <p>CCall Center (To handle front end defaulters).</p>
+        <p>Mid Bucket Collections</p><br><br>
+      
+       <a href="services.html" class="read-btn">
+  <span class="btn-text" style="color: white;">Read More</span>
+  <span class="arrow" style="color: white;">→</span>
+</a>
+      </div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-img">
+        <img src="img/4.jpg" alt="">
+        <div class="overlay"></div>
+      </div>
+      <div class="service-content">
+        <h3>Fraud Control</h3>
+        <p>Liaison with Government Departments</p>
+        <p>Income Tax Returns Verification</p><br>
+     
+        <a href="services.html" class="read-btn">
+  <span class="btn-text" style="color: white;">Read More</span>
+  <span class="arrow" style="color: white;">→</span>
+</a>
+      </div>
+    </div>
+
+    <div class="service-card">
+      <div class="service-img">
+        <img src="img/3.jpg" alt="">
+        <div class="overlay"></div>
+      </div>
+      <div class="service-content">
+        <h3>Other Services</h3>
+        <p>Manpower Placement & Supply</p>
+        <p>Facility Management</p> </br><br>
+       <a href="services.html" class="read-btn">
+  <span class="btn-text" style="color: white;">Read More</span>
+  <span class="arrow" style="color: white;">→</span>
+</a>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+<script>
+const cards = document.querySelectorAll(".service-card");
+
+function revealCards(){
+  const trigger = window.innerHeight * 0.85;
+
+  cards.forEach((card, index)=>{
+    const top = card.getBoundingClientRect().top;
+
+    if(top < trigger){
+      setTimeout(()=>{
+        card.classList.add("show");
+      }, index * 150);  // stagger delay
+    }
+  });
+}
+
+window.addEventListener("scroll", revealCards);
+revealCards();
+</script>
+
+
+
+
+
+
+
+
+
+
+        <section id="network" class="py-20 md:py-28 hover-services">
+       
+
+  <h2 class="section-title">ALL SERVICES</h2>
+
+  <div class="hover-grid">
+
+    <div class="hover-card">
+      <img src="img/SARFAESI.jpg" alt="">
+      <div class="hover-content">
+        <h3>SARFAESI</h3>
+       
+      <a href="services.html" class="read-btn">
+  <span class="btn-text" style="color: white;">Read More</span>
+  <span class="arrow" style="color: white;">→</span>
+</a>
+      </div>
+    </div>
+
+    <div class="hover-card">
+      <img src="img/Field-Collection.jpg" alt="">
+      <div class="hover-content">
+        <h3>FIELD COLLECTIONS</h3>
+      <a href="services.html" class="read-btn">
+  <span class="btn-text" style="color: white;">Read More</span>
+  <span class="arrow" style="color: white;">→</span>
+</a>
+      </div>
+    </div>
+
+    <div class="hover-card">
+      <img src="img/Legal-Services.jpg" alt="">
+      <div class="hover-content">
+        <h3>LEGAL SERVICES</h3>
+     <a href="services.html" class="read-btn">
+  <span class="btn-text" style="color: white;">Read More</span>
+  <span class="arrow" style="color: white;">→</span>
+</a>
+      </div>
+    </div>
+
+    <div class="hover-card">
+      <img src="img/Yard-Services.jpg" alt="">
+      <div class="hover-content">
+        <h3>YARD SERVICES</h3>
+       <a href="services.html" class="read-btn">
+  <span class="btn-text" style="color: white;">Read More</span>
+  <span class="arrow" style="color: white;">→</span>
+</a>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+
+<section id="network" class="py-20 md:py-28 products-flow">
+       
+
+  <h2 class="section-title">PRODUCTS HANDLED</h2>
+
+ <div class="flow-wrapper"> 
+
+    <!-- Center Node -->
+    <div class="center-node">
+      LOAN PRODUCTS
+    </div>
+
+    <!-- Cards -->
+    <div class="flow-cards">
+
+    <div class="flow-card">
+  <img src="img/l1.jpg" class="card-img">
+  <div class="card-content">
+   <a href="product.html"><h3 class="card-title">Corporate / SME Loans</h3></a> 
+  </div>
+</div>
+
+     <div class="flow-card">
+  <img src="img/l2.jpg" class="card-img">
+ <div class="card-content">
+<a href="product.html"><h3 class="card-title">Housing Loans</h3></a>
+  </div>
+</div>
+
+      <div class="flow-card">
+  <img src="img/l3.jpg" class="card-img">
+ <div class="card-content">
+   <a href="product.html"> <h3 class="card-title">Auto Loans</h3></a>
+  </div>
+</div>
+
+     <div class="flow-card">
+  <img src="img/l5.jpg" class="card-img">
+ <div class="card-content">
+   <a href="product.html"> <h3 class="card-title">Personal Loans</h3></a>
+  </div>
+</div>
+
+    <div class="flow-card">
+  <img src="img/l4.jpg" class="card-img">
+  <div class="card-content">
+    <a href="product.html"><h3 class="card-title">Agricultural Loans</h3></a>
+  </div>
+</div>
+
+    </div>
+
+  </div>
+
+</section>
+<script>
+const flowCards = document.querySelectorAll(".flow-card");
+
+function revealFlow(){
+  const trigger = window.innerHeight * 0.85;
+
+  flowCards.forEach((card, index)=>{
+    const top = card.getBoundingClientRect().top;
+
+    if(top < trigger){
+      setTimeout(()=>{
+        card.classList.add("show");
+      }, index * 150);
+    }
+  });
+}
+
+window.addEventListener("scroll", revealFlow);
+revealFlow();
+</script>
+
+
+
+
+
+
+
+
+<section id="network" class="py-20 md:py-28 about-section">
+       
+
+  <h2 class="section-title">WHO WE ARE & WHY CHOOSE US</h2>
+
+ <div class="about-wrapper">
+
+    <!-- LEFT SIDE -->
+    <div class="about-left reveal-left">
+      <p>
+        SM Associates Risk Management Pvt. Ltd. was established in 2000 with a team of highly qualified professionals.
+      </p>
+      <p>
+        We specialize in financial credit and collection related services for Banks and Financial Institutions across India.
+      </p>
+      <p>
+        With 300+ employees and decades of combined experience, we ensure reliable and professional service delivery.
+      </p>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="about-right">
+
+      <div class="feature-card reveal-up">
+        <div class="feature-icon">📞</div>
+        <h3>24/7 Customer Care</h3>
+        <p>Dedicated support team available anytime.</p>
+      </div>
+
+      <div class="feature-card reveal-up">
+        <div class="feature-icon">💰</div>
+        <h3>Best Price Guarantee</h3>
+        <p>Competitive pricing with premium quality service.</p>
+      </div>
+
+      <div class="feature-card reveal-up">
+        <div class="feature-icon">✔️</div>
+        <h3>Best Quality Products</h3>
+        <p>Trusted by leading financial institutions.</p>
+      </div>
+
+      <div class="feature-card reveal-up">
+        <div class="feature-icon">🤝</div>
+        <h3>Thoughtful Service</h3>
+        <p>Customer-first approach in every solution.</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<script>
+const reveals = document.querySelectorAll(".reveal-left, .reveal-up");
+
+function revealOnScroll(){
+  const trigger = window.innerHeight * 0.85;
+
+  reveals.forEach((el, index)=>{
+    const top = el.getBoundingClientRect().top;
+
+    if(top < trigger){
+      setTimeout(()=>{
+        el.classList.add("show");
+      }, index * 150);
+    }
+  });
+}
+
+window.addEventListener("scroll", revealOnScroll);
+revealOnScroll();
+</script>
+
+
+
+
+
+<section id="network" class="py-20 md:py-28 clients-section">
+       
+
+  <h2 class="section-title">OUR CLIENTS</h2>
+
+ 
+  <div class="clients-slider">
+
+    <div class="clients-track">
+
+      <div class="client-logo"><img src="img/c1-300x129.jpg"></div>
+      <div class="client-logo"><img src="img/c10-300x129.jpg"></div>
+      <div class="client-logo"><img src="img/c11-300x129.jpg"></div>
+      <div class="client-logo"><img src="img/c12-300x129.jpg"></div>
+      <div class="client-logo"><img src="img/c13-300x129.jpg"></div>
+       <div class="client-logo"><img src="img/c14-300x129.jpg"></div>
+      <div class="client-logo"><img src="img/c2-300x129.jpg"></div>
+      <div class="client-logo"><img src="img/c4-300x129.jpg"></div>
+      <div class="client-logo"><img src="img/c5-300x129.jpg"></div>
+      <div class="client-logo"><img src="img/c6-300x129.jpg"></div>
+      <div class="client-logo"><img src="img/c7-300x129.jpg"></div>
+      <div class="client-logo"><img src="img/c8-300x129.jpg"></div>
+      <div class="client-logo"><img src="img/c9-300x129.jpg"></div>
+
+
+      <!-- Duplicate for smooth infinite scroll -->
+           <div class="client-logo"><img src="img/c1-300x129.jpg"></div>
+      <div class="client-logo"><img src="img/c10-300x129.jpg"></div>
+      <div class="client-logo"><img src="img/c11-300x129.jpg"></div>
+      <div class="client-logo"><img src="img/c12-300x129.jpg"></div>
+      <div class="client-logo"><img src="img/c13-300x129.jpg"></div>
+       <div class="client-logo"><img src="img/c14-300x129.jpg"></div>
+      <div class="client-logo"><img src="img/c2-300x129.jpg"></div>
+      <div class="client-logo"><img src="img/c4-300x129.jpg"></div>
+      <div class="client-logo"><img src="img/c5-300x129.jpg"></div>
+      <div class="client-logo"><img src="img/c6-300x129.jpg"></div>
+      <div class="client-logo"><img src="img/c7-300x129.jpg"></div>
+      <div class="client-logo"><img src="img/c8-300x129.jpg"></div>
+      <div class="client-logo"><img src="img/c9-300x129.jpg"></div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<section id="network" class="py-20 md:py-28 form-section">
+       
+<div class="form-card">
+
+    <div class="form-left">
+      <div class="form-icon">📄</div>
+      <div>
+        <h2>FORM NO – MGT 7A</h2>
+        <p>Annual Return Form available for download.</p>
+      </div>
+    </div>
+
+    <a href="#" class="form-btn">
+      <span>View & Download Form</span>
+      <i>⬇</i>
+    </a>
+
+  </div>
+
+</section>
+
+
+
+
+
+
+        
+<!--
 
 <section class="relative w-full py-20 mx-auto bg-white overflow-hidden min-h-[720px] h-auto lg:h-[720px] " style="margin-top: 6%;" id="economics">
   <h2 class="relative lg:absolute left-0 top-0 lg:top-12 text-[32px] md:text-[48px] font-medium leading-tight text-black bg-white z-1 mb-12 lg:mb-0  md:max-w-[50%]">30,000+ Cases Per Agent. Redefining Recovery Economics</h2>
@@ -332,7 +693,7 @@ document.querySelectorAll("#mobileMenu a").forEach(link => {
     </div>
   </div>
   
-<!-- Graph container -->
+<!-- Graph container 
 <div class="relative 
             flex flex-col lg:flex-row 
             items-stretch lg:items-end 
@@ -340,20 +701,20 @@ document.querySelectorAll("#mobileMenu a").forEach(link => {
             h-auto lg:h-[600px] 
             z-10 mt-12 lg:mt-0">
 
-  <!-- Small Legacy Bar -->
+  <!-- Small Legacy Bar -
 <div class="w-full lg:flex-1 flex flex-col justify-end">
     <div class="bar bg-gray-200 rounded-md" data-height="100"></div>
   </div>
 
-  <!-- Medium Legacy Bar -->
+  <!-- Medium Legacy Bar --
  <div class="w-full lg:flex-1 flex flex-col justify-end">
     <div class="bar bg-gray-200 rounded-md" data-height="220"></div>
   </div>
 
-  <!-- Legacy Card -->
+  <!-- Legacy Card --
  <div class="flex-1 flex flex-col justify-end relative">
     
-    <!-- Legacy Label -->
+    <!-- Legacy Label --
     <div class="absolute left-1/2 -translate-x-1/2 -top-5">
       <div class="relative bg-[#E5E7EB] text-gray-800 text-sm font-medium px-4 py-2 rounded-md shadow-sm">
         Legacy
@@ -375,10 +736,10 @@ document.querySelectorAll("#mobileMenu a").forEach(link => {
     </div>
   </div>
 
-  <!-- AI Model -->
+  <!-- AI Model -
   <div class="flex-1 flex flex-col justify-end relative">
     
-    <!-- Collekt OS Label -->
+    <!-- Collekt OS Label --
     <div class="absolute left-1/2 -translate-x-1/2 -top-5">
       <div class="relative bg-[#6D28D9] text-white text-sm font-medium px-4 py-2 rounded-md shadow-md" >
         Collekt OS
@@ -489,6 +850,20 @@ window.addEventListener("scroll", () => {
 });
 </script>
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
        
         <section id="lifecycle" class="py-20 md:py-28">
           <div class="text-left md:text-center gap-6 flex flex-col  items-start md:items-center justify-start md:justify-center">
@@ -595,9 +970,9 @@ window.addEventListener("scroll", () => {
                       </div>
                     </div>
                     <p class="font-normal min-h-[100px]  text-brand-secondary  leading-6  max-w-[70%]">Orchestrate and optimise existing agency and internal teams, without replacing them.
-                      <!-- -->
+                      
                       <br>
-                      <!-- -->The OS assigns complex cases by intent, tracks performance at task level, and reallocates work dynamically based on outcomes.
+                      >The OS assigns complex cases by intent, tracks performance at task level, and reallocates work dynamically based on outcomes.
                     </p>
                   </div>
                   <div class="flex flex-row flex-wrap gap-2 mt-auto">
@@ -641,9 +1016,9 @@ window.addEventListener("scroll", () => {
                       </div>
                     </div>
                     <p class="font-normal min-h-[100px]  text-brand-secondary  leading-6  max-w-[70%]">Fully digital-first recovery with selective human escalation.
-                      <!-- -->
+                    
                       <br>
-                      <!-- -->Digital runs end to end across accounts. Human intervention is triggered by signal, not default.
+                     Digital runs end to end across accounts. Human intervention is triggered by signal, not default.
                     </p>
                   </div>
                   <div class="flex flex-row flex-wrap gap-2 mt-auto">
@@ -671,170 +1046,13 @@ window.addEventListener("scroll", () => {
             </div>
           </div>
         </section>
-        <section id="network" class="py-20 md:py-28">
-          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 ">
-            <div class="text-left flex flex-col ">
-              <h2 class="font-medium text-xl md:text-2xl lg:text-[3rem] leading-xl md:leading-2xl lg:leading-3xl text-primary w-full"style="line-height: 4rem;">Intelligence That Compounds With Every Case</h2>
-              <p class="max-w-[70%] font-normal text-regular md:text-base lg:text-lg leading-sm md:leading-base lg:leading-lg text-brand-secondary w-full mt-auto">We sit above your existing stack, interpreting live behavioural signals to drive continuous scoring, dynamic routing, and autonomous execution across digital and human channels. Every engagement sharpens the model. Every resolution strengthens future performance.</p>
-            </div>
-            <div class="flex flex-col justify-center w-full py-0 px-6 md:px-0 md:py-8.5 bg-[#F8F8F8] border border-stroke-dark rounded-md">
-              <svg width="427" height="427" viewBox="0 0 629 629" fill="none" xmlns="#" class="w-full">
-                <path d="M595 314L35 314" stroke="#E3E1E0" stroke-width="1.5" opacity="1" pathLength="1" stroke-dashoffset="0" stroke-dasharray="1 1"></path>
-                <path d="M315 34V594" stroke="#E3E1E0" stroke-width="1.5" opacity="1" pathLength="1" stroke-dashoffset="0" stroke-dasharray="1 1"></path>
-                <circle cx="314.5" cy="314.5" r="314" stroke="#CECECE" stroke-dasharray="5 5" fill="none" opacity="1"></circle>
-                <circle cx="315" cy="314" r="237.5" stroke="#CECECE" stroke-dasharray="5 5" fill="none" opacity="1"></circle>
-                <circle cx="314.5" cy="314.5" r="172" stroke="#CECECE" stroke-dasharray="5 5" fill="none" opacity="1"></circle>
-                <path d="M62 404C62 404 278.146 369.979 273.939 311.006C269.81 253.109 62 227 62 227" stroke="#E3E1E0" fill="none" opacity="1" pathLength="1" stroke-dashoffset="0" stroke-dasharray="1 1"></path>
-                <path d="M62 457C62 457 278.146 403.374 273.939 310.416C269.81 219.154 62 178 62 178" stroke="#E3E1E0" fill="none" opacity="1" pathLength="1" stroke-dashoffset="0" stroke-dasharray="1 1"></path>
-                <path d="M568 404C568 404 351.854 369.979 356.061 311.006C360.19 253.109 568 227 568 227" stroke="#E3E1E0" fill="none" opacity="1" pathLength="1" stroke-dashoffset="0" stroke-dasharray="1 1"></path>
-                <path d="M568 457C568 457 351.854 403.374 356.061 310.416C360.19 219.154 568 178 568 178" stroke="#E3E1E0" fill="none" opacity="1" pathLength="1" stroke-dashoffset="0" stroke-dasharray="1 1"></path>
-                <path d="M225 61C225 61 259.021 277.146 317.994 272.939C375.891 268.81 402 61 402 61" stroke="#E3E1E0" fill="none" opacity="1" pathLength="1" stroke-dashoffset="0" stroke-dasharray="1 1"></path>
-                <path d="M172 61C172 61 225.626 277.146 318.584 272.939C409.846 268.81 451 61 451 61" stroke="#E3E1E0" fill="none" opacity="1" pathLength="1" stroke-dashoffset="0" stroke-dasharray="1 1"></path>
-                <path d="M225 567C225 567 259.021 350.854 317.994 355.061C375.891 359.19 402 567 402 567" stroke="#E3E1E0" fill="none" opacity="1" pathLength="1" stroke-dashoffset="0" stroke-dasharray="1 1"></path>
-                <path d="M172 567C172 567 225.626 350.854 318.584 355.061C409.846 359.19 451 567 451 567" stroke="#E3E1E0" fill="none" opacity="1" pathLength="1" stroke-dashoffset="0" stroke-dasharray="1 1"></path>
-                <circle r="4" fill="#6F42C1" cx="274" cy="314" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="4" fill="#6F42C1" cx="356" cy="314" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="4" fill="#6F42C1" cx="315" cy="273" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="4" fill="#6F42C1" cx="315" cy="355" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="216" cy="314" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="414" cy="314" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="315" cy="215" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="315" cy="413" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="216" cy="263" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="216" cy="364" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="414" cy="263" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="414" cy="364" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="265" cy="215" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="366" cy="215" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="265" cy="413" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="366" cy="413" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="229" cy="244" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="401" cy="244" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="229" cy="384" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="401" cy="384" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="245" cy="228" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="385" cy="228" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="245" cy="400" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="385" cy="400" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="126" cy="314" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="504" cy="314" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="315" cy="125" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="315" cy="503" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="129" cy="391" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="129" cy="238" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="501" cy="391" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="501" cy="238" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="143" cy="430" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="143" cy="201" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="487" cy="430" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="487" cy="201" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="238" cy="128" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="391" cy="128" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="238" cy="500" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="391" cy="500" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="199" cy="142" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="428" cy="142" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="199" cy="486" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="428" cy="486" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="62" cy="404" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="62" cy="227" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="62" cy="457" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="62" cy="178" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="568" cy="404" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="568" cy="227" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="568" cy="457" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="568" cy="178" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="225" cy="61" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="402" cy="61" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="172" cy="61" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="451" cy="61" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="225" cy="567" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="402" cy="567" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="172" cy="567" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="451" cy="567" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="35" cy="314" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="595" cy="314" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="315" cy="34" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle r="3" fill="#6F42C1" cx="315" cy="594" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle cx="315" cy="314" r="8.5" fill="#F8F8F8" stroke="#848484" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                <circle cx="315" cy="314" r="3.6" fill="#6F42C1" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-              </svg>
-            </div>
-          </div>
-          <div class="w-full grid grid-cols-1 md:grid-cols-3 gap-5.5 mt-28">
-            <div class=" bg-[#19001E03] border border-stroke-dark rounded-md px-4 md:px-5 py-6 md:py-9">
-              <div class="flex flex-col gap-6">
-                <svg width="26" height="25" viewBox="0 0 26 25" fill="none" xmlns="#" class="">
-                  <circle r="3" fill="#6F42C1" cx="20" cy="6"></circle>
-                  <circle r="3" fill="#6F42C1" cx="13" cy="3"></circle>
-                  <circle r="2.5" fill="#6F42C1" cx="23.5" cy="12.5"></circle>
-                  <circle r="2.5" fill="#6F42C1" cx="2.5" cy="12.5"></circle>
-                  <circle r="3" fill="#6F42C1" cx="6" cy="6"></circle>
-                  <circle r="3" fill="#6F42C1" cx="20" cy="19"></circle>
-                  <circle r="3" fill="#6F42C1" cx="13" cy="22"></circle>
-                  <circle r="3" fill="#6F42C1" cx="6" cy="19"></circle>
-                </svg>
-                <h3 class="font-normal font-sans text-lg md:text-2xl leading-lg md:leading-xl text-primary mb-24">CONTINUOUS IMPROVEMENT</h3>
-                <p class="font-sans text-brand-secondary font-md text-md md:text-base leading-sm md:leading-base text-secondary">Every case strengthens the decisioning model across the network.</p>
-                <div class="bg-brand-purple-fill bg-strips w-fit rounded-md">
-                  <div class="py-2 px-4 relative border-dash-box  rounded-md flex items-center justify-left px-2  w-fit gap-2">
-                    <span class="h-[6px] w-[6px] rounded-full bg-[#6F42C1] shrink-0"></span>
-                    <p class="font-sans text-brand-secondary font-sm text-sm md:text-sm uppercase text-secondary text-left ">Performance improves automatically over time</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class=" bg-[#19001E03] border border-stroke-dark rounded-md px-4 md:px-5 py-6 md:py-9">
-              <div class="flex flex-col gap-6">
-                <svg width="29" height="29" viewBox="0 0 29 29" fill="none" xmlns="#" class="">
-                  <circle cx="15" cy="14" r="2" fill="#6F42C1" opacity="0.7330037482606713"></circle>
-                  <circle cx="15" cy="9" r="2" fill="#6F42C1" opacity="0"></circle>
-                  <circle cx="15" cy="19" r="2" fill="#6F42C1" opacity="0"></circle>
-                  <circle cx="20" cy="14" r="2" fill="#6F42C1" opacity="0"></circle>
-                  <circle cx="10" cy="14" r="2" fill="#6F42C1" opacity="0"></circle>
-                  <circle cx="15" cy="4" r="2" fill="#6F42C1" opacity="0"></circle>
-                  <circle cx="15" cy="24" r="2" fill="#6F42C1" opacity="0"></circle>
-                  <circle cx="25" cy="14" r="2" fill="#6F42C1" opacity="0"></circle>
-                  <circle cx="5" cy="14" r="2" fill="#6F42C1" opacity="0"></circle>
-                  <circle cx="10" cy="2" r="1.5" stroke="#6F42C1" opacity="0.1913314386329148"></circle>
-                  <circle cx="20" cy="2" r="1.5" stroke="#6F42C1" opacity="0.1913314386329148"></circle>
-                  <circle cx="2" cy="9" r="1.5" stroke="#6F42C1" opacity="0.1913314386329148"></circle>
-                  <circle cx="27" cy="9" r="1.5" stroke="#6F42C1" opacity="0.1913314386329148"></circle>
-                  <circle cx="2" cy="19" r="1.5" stroke="#6F42C1" opacity="0.1913314386329148"></circle>
-                  <circle cx="27" cy="19" r="1.5" stroke="#6F42C1" opacity="0.1913314386329148"></circle>
-                  <circle cx="20" cy="27" r="1.5" stroke="#6F42C1" opacity="0.1913314386329148"></circle>
-                  <circle cx="10" cy="27" r="1.5" stroke="#6F42C1" opacity="0.1913314386329148"></circle>
-                </svg>
-                <h3 class="font-normal font-sans text-lg md:text-2xl leading-lg md:leading-xl text-primary mb-24">INFRASTRUCTURE ECONOMICS</h3>
-                <p class="font-sans text-brand-secondary font-md text-md md:text-base leading-sm md:leading-base text-secondary">More volume increases intelligence without increasing headcount.</p>
-                <div class="bg-brand-purple-fill bg-strips w-fit rounded-md">
-                  <div class="py-2 px-4  border-dash-box  relative bg-accent-light  rounded-md flex items-center justify-left px-2 w-fit gap-2">
-                    <span class="h-[6px] w-[6px] rounded-full bg-[#6F42C1] shrink-0"></span>
-                    <p class="font-sans text-brand-secondary font-sm text-sm md:text-sm uppercase text-secondary text-left ">60–70% LOWER COST PER CASE</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class=" bg-[#19001E03] border border-stroke-dark rounded-md px-4 md:px-5 py-6 md:py-9">
-              <div class="flex flex-col gap-6">
-                <svg width="21" height="29" viewBox="0 0 21 29" fill="none" xmlns="#" class="">
-                  <circle cx="2" cy="19" r="2" fill="#6F42C1" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                  <circle cx="7" cy="14" r="2" fill="#6F42C1" opacity="1" style="transform: none; transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                  <circle cx="13" cy="16" r="2" fill="#6F42C1" opacity="0.8913175395864528" style="transform: translateY(0.543412px); transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                  <circle cx="19" cy="11" r="2" fill="#6F42C1" opacity="0.4813271028397139" style="transform: translateY(2.59336px); transform-origin: 50% 50% 0px; transform-box: fill-box;"></circle>
-                </svg>
-                <h3 class="font-normal font-sans text-lg md:text-2xl leading-lg md:leading-xl text-primary mb-24">PROPRIETARY BEHAVIOURAL DATA</h3>
-                <p class="font-sans text-brand-secondary font-md text-md md:text-base leading-sm md:leading-base text-secondary">Over 8 million cases in our behavioural training corpus.</p>
-                <div class="bg-brand-purple-fill bg-strips w-fit rounded-md">
-                  <div class=" relative border-dash-box  rounded-md flex items-center justify-left py-2 px-4  w-fit gap-2">
-                    <span class="h-[6px] w-[6px] rounded-full bg-[#6F42C1] shrink-0"></span>
-                    <p class=" font-sans text-brand-secondary font-sm text-sm md:text-sm uppercase text-secondary text-left  ">DECISIONS GROUNDED IN REAL RECOVERY OUTCOMES, NOT THEORY</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+
+        
+
+
+
+
+
 
         <section class="py-20 md:py-28 px-4 md:px-25 bg-white">
           <div class="mx-auto">
@@ -1450,57 +1668,76 @@ window.addEventListener("scroll", () => {
               </svg>
             </div>
           </div>
-        </section>
+        </section>-->
+
+
+
 
 
 
 <!--Footer-->
+<footer class="modern-footer">
 
+  <div class="footer-wrapper">
 
-        <footer class="py-20 md:py-30">
-          <div class="grid grid-cols-1 md:grid-cols-2  gap-10">
-            <div>
-              <img alt="Collekt" loading="lazy" width="130" height="30" decoding="async" data-nimg="1" style="color:transparent" src="img/logo.f38a73ad.svg">
-              <p class="text-sm text-brand-secondary leading-5 mt-6">Collekt Limited is a company registered in England and Wales (Company No. 15771475). <br>Registered Office: Coppersun Suite, Cardinal Point, Park Road, Rickmansworth, WD3 1RE. <br>VAT Registration No. 471479858. </p>
-            </div>
-            <div>
-              <ul class="flex flex-col md:flex-row items-start md:items-end justify-start md:justify-end gap-8 text-sm text-brand-secondary h-full leading-5">
-                <div class="flex items-center gap-1">
-                  <li>
-                    <a target="_blank" href="#">
-                      <img class="cursor-pointer grayscale" src="img/linkedin-icon.9620fbd6.png" alt="linkedin icon png" width="20" height="20">
-                    </a>
-                  </li>
-                  <li>
-                    <a href="#">
-                      <img class="cursor-pointer grayscale" src="img/mail-icon.1c5f4bfa.png" alt="mail icon png" width="20" height="20">
-                    </a>
-                  </li>
-                </div>
-                <li>
-                  <a href="#">Privacy Policy</a>
-                </li>
-                <li>
-                  <a href="#">Cookie Policy</a>
-                </li>
-                <li>
-                  <a href="#">Terms of Use</a>
-                </li>
-                <li>
-                  <a href="#">Careers</a>
-                </li>
-              </ul>
-            </div>
-          </div>
-          <div class="flex items-center  mt-10 border-t border-stroke-light pt-10">
-            <p class="text-sm text-brand-secondary leading-5">Collekt Limited develops and licenses AI-driven technology infrastructure designed to support high standards of operational and regulatory performance within credit and recovery ecosystems. <br>Collekt Limited does not act as a lender and does not provide consumer credit, debt advice, or regulated debt collection services in the United Kingdom. <br>Operational debt recovery services in India may be delivered by Collekt Tech LLP (LLPIN: ACK-2677), a group entity registered in Mumbai, India, in accordance with applicable local laws. <br>
-              <a href="#" class="underline cursor-pointer"> hello@collekt.ai</a>
-            </p>
-          </div>
-        </footer>
-      </div>
-      <!--$-->
-      <!--/$-->
+    <!-- ABOUT -->
+    <div class="footer-box">
+      <img src="img/logo.png" alt="SM Associates" class="footer-logo">
+      <p>
+        SM Associates Risk Management Pvt. Ltd. delivers professional
+        credit, recovery and advisory services with operational excellence
+        and regulatory compliance.
+      </p>
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="product.html">Products</a></li>
+        <li><a href="clients.html">Clients</a></li>
+      </ul>
+    </div>
+
+    <!-- SERVICES -->
+    <div class="footer-box">
+      <h3>Our Services</h3>
+      <ul>
+        <li><a href="services.html">Legal Services</a></li>
+        <li><a href="services.html">Field Collections</a></li>
+        <li><a href="services.html">Pre Disbursal</a></li>
+        <li><a href="services.html">Auction Services</a></li>
+        <li><a href="services.html">Fraud Control</a></li>
+      </ul>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-box">
+      <h3>Contact Us</h3>
+      <p>
+        No.10/17, 2nd Floor,<br>
+        East Ellaiamman Koil Street,<br>
+        Chennai – 600085
+      </p>
+
+      <p><strong>Phone:</strong><br>
+      044 – 4306 0206</p>
+
+      <p><strong>Email:</strong><br>
+      smarmpl.ho@gmail.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 SM Associates Risk Management Pvt. Ltd. | All Rights Reserved
+  </div>
+
+</footer>
+    
     </main>
     
   </body>

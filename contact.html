@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<!--Crs4HH9DBXGhe_dz72uAw-->
+<html lang="en">
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+      <link rel="stylesheet" href="css/style.css" data-precedence="next">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+  </head>
+
+  <body class="geist_a71539c9-module__T19VSG__variable antialiased">
+ <header id="header">
+  <div class="nav-container">
+    <div class="logo">
+<img src="img/logo.png" class="site-logo" alt="Logo">
+    </div>
+
+     <nav id="nav">
+
+  <a href="index.html">Home</a>
+
+  <!-- ABOUT -->
+  <div class="dropdown">
+    <a href="about.html" class="dropbtn">
+      About Us <span class="arrow">▾</span>
+    </a>
+
+    <div class="dropdown-menu">
+      <a href="about.html#keystrength">Key Strength</a>
+      <a href="about.html#capabilities">Capabilities</a>
+      <a href="about.html#speciality">Speciality</a>
+    </div>
+  </div>
+
+  <a href="services.html">Services</a>
+  <a href="product.html">Product Handled</a>
+  <a href="clients.html">Clients</a>
+  <a href="contact.html" class="demo-btn">Contact Us</a>
+
+</nav>
+
+
+      
+
+      <!-- SERVICES 
+      <div class="dropdown mega">
+        <a href="#">Services ▾</a>
+
+        <div class="mega-menu" style="margin-top: 30px;">
+          <div class="mega-column">
+            <a href="#">Web Development</a>
+            <a href="#">Mobile App Development</a>
+            <a href="#">UI/UX Design</a>
+            <a href="#">E-Commerce Solutions</a>
+          </div>
+
+          <div class="mega-column">
+            <a href="#">SEO Optimization</a>
+            <a href="#">Digital Marketing</a>
+            <a href="#">Brand Strategy</a>
+            <a href="#">Content Creation</a>
+          </div>
+
+          <div class="mega-column">
+            <a href="#">Cloud Services</a>
+            <a href="#">AI & Automation</a>
+            <a href="#">Cyber Security</a>
+            <a href="#">IT Consulting</a>
+          
+          </div>
+
+ <div class="mega-column">
+            <a href="#">Cloud Services</a>
+              <a href="#">Maintenance & Support</a>
+          </div>
+
+          </div>
+
+  
+      </div>-->
+
+
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+  </div>
+</header>
+<script>
+const header = document.getElementById("header");
+const menuToggle = document.getElementById("menu-toggle");
+const nav = document.getElementById("nav");
+
+window.addEventListener("scroll", function(){
+  if(window.scrollY > 80){
+    header.classList.add("shrink");
+  }else{
+    header.classList.remove("shrink");
+  }
+});
+
+/* Mobile menu */
+menuToggle.addEventListener("click", function(){
+  nav.classList.toggle("active");
+});
+
+/* Mobile dropdown */
+document.querySelectorAll(".dropdown > a").forEach(item=>{
+  item.addEventListener("click", function(e){
+    if(window.innerWidth < 992){
+      e.preventDefault();
+      this.parentElement.classList.toggle("active");
+    }
+  });
+});
+</script>
+
+
+
+  <main >
+
+  
+
+  <section class="inner-banner">
+  <div class="inner-banner-overlay"></div>
+
+  <div class="inner-banner-content">
+
+    <div class="banner-left">
+      <h1 style="text-align: center;">CLIENTS</h1>
+    </div>
+
+   
+
+  </div>
+</section>
+
+
+<section class="contact-section">
+
+  <div class="contact-container">
+
+    <!-- LEFT SIDE -->
+    <div class="contact-left">
+
+      <div class="info-card">
+        <div class="info-icon">
+          <i class="fa fa-phone"></i>
+        </div>
+        <div class="info-text">
+          <h4>Call Us</h4>
+          <p>044 – 4306 0206</p>
+          <p>044 – 4853 0577</p>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <div class="info-icon">
+          <i class="fa fa-map-marker"></i>
+        </div>
+        <div class="info-text">
+          <h4>Office Address</h4>
+          <p>No.10/17, 2nd Floor,<br>
+          East Ellaiamman Koil Street,<br>
+          Kotturpuram, Chennai – 600085</p>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <div class="info-icon">
+          <i class="fa fa-envelope"></i>
+        </div>
+        <div class="info-text">
+          <h4>Email Address</h4>
+          <p>smarmpl.ho@gmail.com</p>
+        </div>
+      </div>
+
+      <!-- SMALL MAP -->
+      <div class="map-box">
+        <iframe 
+          src="https://www.google.com/maps?q=Kotturpuram,Chennai&output=embed"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+    </div>
+
+
+    <!-- RIGHT SIDE FORM -->
+    <div class="contact-right">
+
+      <h2>Get In Touch</h2>
+      <p class="subtitle">We would love to hear from you</p>
+
+      <form class="contact-form">
+
+        <div class="form-group">
+          <input type="text" required>
+          <label>Your Name</label>
+        </div>
+
+        <div class="form-group">
+          <input type="email" required>
+          <label>Email Address</label>
+        </div>
+
+        <div class="form-group">
+          <input type="text">
+          <label>Phone Number</label>
+        </div>
+
+        <div class="form-group">
+          <textarea rows="4" required></textarea>
+          <label>Your Message</label>
+        </div>
+
+        <button type="submit" class="btn-submit">
+          Send Message
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!--Footer-->
+<footer class="modern-footer">
+
+  <div class="footer-wrapper">
+
+    <!-- ABOUT -->
+    <div class="footer-box">
+      <img src="img/logo.png" alt="SM Associates" class="footer-logo">
+      <p>
+        SM Associates Risk Management Pvt. Ltd. delivers professional
+        credit, recovery and advisory services with operational excellence
+        and regulatory compliance.
+      </p>
+    </div>
+
+   
+    <!-- QUICK LINKS -->
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="product.html">Products</a></li>
+        <li><a href="clients.html">Clients</a></li>
+      </ul>
+    </div>
+
+    <!-- SERVICES -->
+    <div class="footer-box">
+      <h3>Our Services</h3>
+      <ul>
+        <li><a href="services.html">Legal Services</a></li>
+        <li><a href="services.html">Field Collections</a></li>
+        <li><a href="services.html">Pre Disbursal</a></li>
+        <li><a href="services.html">Auction Services</a></li>
+        <li><a href="services.html">Fraud Control</a></li>
+      </ul>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-box">
+      <h3>Contact Us</h3>
+      <p>
+        No.10/17, 2nd Floor,<br>
+        East Ellaiamman Koil Street,<br>
+        Chennai – 600085
+      </p>
+
+      <p><strong>Phone:</strong><br>
+      044 – 4306 0206</p>
+
+      <p><strong>Email:</strong><br>
+      smarmpl.ho@gmail.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 SM Associates Risk Management Pvt. Ltd. | All Rights Reserved
+  </div>
+
+</footer>
+    
+    </main>
+    
+  </body>
+</html>
